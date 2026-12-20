@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 246" width="1000" height="246" role="img" aria-labelledby="title desc">
+<title id="title">One rollout, two observations</title><desc id="desc">Kubernetes reported a successful deployment while one client request timed out after 2,002 milliseconds. Two protected tests passed 148 and 120 requests respectively.</desc>
+<style>text {font-family:"DejaVu Sans",Arial,sans-serif;}</style>
+<rect width="1000" height="246" rx="20" fill="#f3f7fb"/>
+<rect x="0" y="0" width="1000" height="246" rx="18" fill="#102942" stroke="none" stroke-width="1.5"/>
+<text x="28" y="43" font-size="27" font-weight="700" fill="white" text-anchor="start">One rollout, two observations</text>
+<text x="972" y="42" font-size="18" font-weight="400" fill="#c1d8f3" text-anchor="end">K3s   /   Traefik   /   HTTP</text>
+<rect x="28" y="65" width="462" height="105" rx="12" fill="#1c3956" stroke="none" stroke-width="1.5"/>
+<text x="46" y="90" font-size="15" font-weight="700" fill="#d9eafa" text-anchor="start">DEPLOYMENT CONTROLLER</text>
+<text x="46" y="125" font-size="23" font-weight="700" fill="#b1f1d4" text-anchor="start">Rollout complete</text>
+<text x="46" y="152" font-size="18" font-weight="400" fill="#e1edf9" text-anchor="start">Three desired replicas</text>
+<rect x="510" y="65" width="462" height="105" rx="12" fill="#1c3956" stroke="none" stroke-width="1.5"/>
+<text x="528" y="90" font-size="15" font-weight="700" fill="#d9eafa" text-anchor="start">CLIENT REQUEST LOOP</text>
+<text x="528" y="125" font-size="23" font-weight="700" fill="#ffcc92" text-anchor="start">One request timed out</text>
+<text x="528" y="152" font-size="18" font-weight="400" fill="#e1edf9" text-anchor="start">curl error 28 after 2,002 ms</text>
+<text x="30" y="216" font-size="16" font-weight="700" fill="#b1f1d4" text-anchor="start">AFTER THE FIX</text>
+<text x="210" y="216" font-size="21" font-weight="700" fill="white" text-anchor="start">148 / 148 requests passed</text>
+<text x="550" y="216" font-size="21" font-weight="700" fill="white" text-anchor="start">120 / 120 passed on repeat</text>
+</svg>
