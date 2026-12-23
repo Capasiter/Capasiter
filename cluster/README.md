@@ -51,3 +51,9 @@ awk '$1!="200"{n++} END{print NR,"requests",n+0,"failures"}' portfolio-check.log
 In Grafana with Prometheus, check kube_deployment_status_replicas_available{namespace="portfolio",deployment="portfolio"} and container_memory_working_set_bytes{namespace="portfolio",container="nginx"} if exported. Expect three available replicas and memory below 64 MiB per container. One additional pod may start during rollout, and terminating pods can overlap. All nodes share a host.
 
 If a release fails, revert its Git commit, push the revert and manually sync the restored revision. Check rollout status and HTTP responses again. Kubernetes pauses a stalled rollout without automatically rolling back.
+
+## Scripted first deployment
+
+Use this alternative to the manual registration steps above from a clean Git clone with Bash, Git and kubectl. Run `bash cluster/launch.sh check` first. It checks the context, nodes, resource names and revision, renders the configuration and submits a server dry run of the Application. Check node capacity and Argo project permissions separately.
+
+Run `bash cluster/launch.sh deploy YOUR_LAB_CONTEXT` with the exact verified context name. This creates the Application and requests a single sync of the checked commit. It leaves automatic sync, pruning and Ingress off. If the sync is delayed, inspect Argo CD and run `bash cluster/launch.sh verify YOUR_LAB_CONTEXT` from the same checkout. The check requires service proxy read access. If denied, use the port-forward procedure above instead of expanding permissions. Ten matching responses verify content at the service level. They do not establish traffic distribution or failover.
