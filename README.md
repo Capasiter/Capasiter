@@ -2,6 +2,8 @@
 
 **Linux systems and infrastructure operations** · Blaine, Minnesota
 
+I’m looking for roles in Linux support, systems administration and infrastructure operations. In my home lab, I build and troubleshoot a three-node Kubernetes cluster on Ubuntu.
+
 [Infrastructure portfolio](https://github.com/Capasiter/homelab-portfolio) · [Résumé (PDF)](https://github.com/Capasiter/homelab-portfolio/blob/main/resume/Lee_Austin_Infrastructure_Support_Resume_2026.pdf) · [LinkedIn](https://www.linkedin.com/in/leeaustinmn/)
 
 I came to Linux administration through manufacturing, field service and computer repair. One habit I brought with me is to test a repair from the customer’s side. That’s how I caught a request timeout during a rollout that Kubernetes marked successful.
@@ -32,6 +34,9 @@ I provisioned three Ubuntu VMs with OpenTofu and configured K3s with Ansible. A 
 
 The three servers share one Proxmox host. I use this setup to practice Linux troubleshooting, Kubernetes operations and recovery within that physical limit. Prometheus and Grafana give me a view of the services, and Bash and Python let me turn a one-off investigation into a repeatable test.
 
-**Try it locally** — [Replay eight diagnostic rules against 928 synthetic cases](https://github.com/Capasiter/homelab-portfolio/tree/main/labs/diagnostics) with Python. No cluster or AI service is required.
+## Try two projects locally
 
-I’m interested in Linux support, systems administration and infrastructure operations roles. [Get in touch on LinkedIn](https://www.linkedin.com/in/leeaustinmn/).
+- [Kubernetes alert rules](https://github.com/Capasiter/homelab-portfolio/blob/main/labs/diagnostics/README.md) · Replay 928 synthetic cases with Python. The reviewed rules caught all 60 expected alerts with no false alarms in this test.
+- [Application restore verifier](https://github.com/Capasiter/homelab-portfolio/blob/main/docs/application-restore-verifier.md) · Run eight Linux test cases, including a restore where the file contents match but the permissions have changed.
+
+Both exercises run without a cluster. [Get in touch on LinkedIn](https://www.linkedin.com/in/leeaustinmn/).
