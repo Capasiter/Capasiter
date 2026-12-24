@@ -4,7 +4,7 @@
 
 I’m looking for roles in Linux support, systems administration and infrastructure operations. In my home lab, I build and troubleshoot a three-node Kubernetes cluster on Ubuntu.
 
-[Portfolio website](https://capasiter.github.io/Capasiter/) · [Lab repository](https://github.com/Capasiter/homelab-portfolio) · [Résumé (PDF)](https://github.com/Capasiter/homelab-portfolio/blob/main/resume/Lee_Austin_Infrastructure_Support_Resume_2026.pdf) · [LinkedIn](https://www.linkedin.com/in/leeaustinmn/)
+[Portfolio website](https://capasiter.github.io/Capasiter/) · [Lab repository](https://github.com/Capasiter/homelab-portfolio) · [Résumé (PDF)](https://github.com/Capasiter/homelab-portfolio/blob/main/resume/Lee_Austin_Infrastructure_Support_Resume_2026.pdf) · [LinkedIn](https://www.linkedin.com/in/leeaustinmn/) · [Medium](https://medium.com/@capasiter)
 
 I came to Linux administration through manufacturing, field service and computer repair. One habit I brought with me is to test a repair from the customer’s side. That’s how I caught a request timeout during a rollout that Kubernetes marked successful.
 
